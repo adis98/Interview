@@ -88,7 +88,7 @@ if __name__ == "__main__":
             train_x_uncond = train_x[:, :, uncond_indices]
 
             t_mat = torch.randint_like( train_x_uncond, low = 0, high = T-1)
-            alpha_t =
+            #alpha_t =
             alpha_t = torch.concat(alpha_t).unsqueeze(-1)
 
 
